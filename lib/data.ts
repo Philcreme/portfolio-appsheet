@@ -1,0 +1,178 @@
+export const projects = [
+  {
+    id: 1,
+    title: "Field Service Management App",
+    description: "End-to-end mobile app replacing paper-based inspection workflows for a 200-person utility company. Real-time sync, offline capability, and automated reporting.",
+    problem: "Field technicians used paper forms for 400+ daily inspections. Data entry took 3hrs/day and errors caused compliance failures.",
+    solution: "Custom AppSheet app with barcode scanning, GPS tracking, photo capture, and automated PDF report generation via Apps Script.",
+    industry: "utilities",
+    useCase: "field-ops",
+    tags: ["AppSheet", "Apps Script", "Google Sheets", "PDF Automation", "Offline Mode"],
+    metrics: ["87% reduction in data entry time", "Zero compliance failures post-launch", "200+ users onboarded in 2 weeks"],
+    featured: true,
+    color: "blue",
+  },
+  {
+    id: 2,
+    title: "Inventory & Purchase Order System",
+    description: "Automated inventory tracking and PO generation system for a manufacturing SME, connected to supplier APIs and accounting software.",
+    problem: "Manual inventory counting led to stockouts costing $50K/month. Purchase orders took 4 days to process.",
+    solution: "AppSheet dashboard with low-stock alerts, automated PO creation, multi-approval workflows, and QuickBooks integration.",
+    industry: "manufacturing",
+    useCase: "inventory",
+    tags: ["AppSheet", "Make.com", "Google Sheets", "Webhooks", "QuickBooks"],
+    metrics: ["$50K/mo stockout losses eliminated", "PO processing from 4 days → 2 hours", "98% inventory accuracy"],
+    featured: true,
+    color: "emerald",
+  },
+  {
+    id: 3,
+    title: "HR Onboarding & Compliance Portal",
+    description: "Streamlined employee onboarding with automated document collection, task assignment, and compliance tracking across 6 departments.",
+    problem: "HR spent 20hrs per new hire on manual onboarding coordination. Documents were lost, tasks missed, compliance gaps created liability.",
+    solution: "Multi-role AppSheet portal with conditional forms, document upload tracking, automated email sequences, and dashboard visibility.",
+    industry: "hr",
+    useCase: "hr",
+    tags: ["AppSheet", "Google Workspace", "Apps Script", "Gmail Automation"],
+    metrics: ["20hrs per hire → 3hrs", "100% document compliance rate", "30% faster time-to-productivity"],
+    featured: true,
+    color: "blue",
+  },
+  {
+    id: 4,
+    title: "Real Estate CRM & Lead Pipeline",
+    description: "Custom CRM replacing Salesforce for a boutique real estate agency. Lead scoring, automated follow-ups, and deal pipeline visualization.",
+    industry: "real-estate",
+    useCase: "crm",
+    tags: ["AppSheet", "Make.com", "Google Sheets", "Twilio", "Calendar API"],
+    metrics: ["45% increase in lead conversion", "Saved $18K/yr vs Salesforce"],
+    featured: false,
+    color: "emerald",
+  },
+  {
+    id: 5,
+    title: "School Attendance & Grading System",
+    description: "Mobile-first attendance and grade management app for a K-12 private school with 800 students and 60 teachers.",
+    industry: "education",
+    useCase: "education",
+    tags: ["AppSheet", "Google Sheets", "Apps Script", "Parent Portal"],
+    metrics: ["60 teachers onboarded", "Parent visibility increased 3x"],
+    featured: false,
+    color: "blue",
+  },
+  {
+    id: 6,
+    title: "Healthcare Patient Intake System",
+    description: "HIPAA-compliant digital intake replacing paper forms for a multi-location clinic. Automated scheduling and referral tracking.",
+    industry: "healthcare",
+    useCase: "healthcare",
+    tags: ["AppSheet", "Google Workspace", "Calendar API", "Secure Forms"],
+    metrics: ["60% reduction in wait time", "Zero data entry errors"],
+    featured: false,
+    color: "emerald",
+  },
+];
+
+export const caseStudies = projects.filter(p => p.featured);
+
+export const testimonials = [
+  {
+    name: "Sarah Chen",
+    role: "Operations Director",
+    company: "PowerGrid Utilities",
+    text: "Our field teams went from drowning in paperwork to having real-time data at their fingertips. The AppSheet solution delivered ROI in the first month. Truly transformative work.",
+    avatar: "SC",
+    rating: 5,
+  },
+  {
+    name: "Marcus Oduya",
+    role: "CEO",
+    company: "Vertex Manufacturing",
+    text: "We were hemorrhaging money from inventory issues. Within 6 weeks of deployment, stockouts were eliminated and our purchasing team was unrecognizable. Best investment we made this year.",
+    avatar: "MO",
+    rating: 5,
+  },
+  {
+    name: "Amara Nwosu",
+    role: "Head of HR",
+    company: "TechScale Africa",
+    text: "The onboarding portal didn't just save time — it transformed how our new hires experience joining the company. Professional, seamless, and completely automated.",
+    avatar: "AN",
+    rating: 5,
+  },
+  {
+    name: "David Kimani",
+    role: "Founder",
+    company: "Serene Realty Group",
+    text: "I was skeptical about ditching Salesforce. Six months later, I can't imagine going back. Custom-built for exactly how we work, at a fraction of the cost.",
+    avatar: "DK",
+    rating: 5,
+  },
+];
+
+export const skills = [
+  { name: "AppSheet", category: "platform", level: 98 },
+  { name: "Google Sheets", category: "data", level: 95 },
+  { name: "Apps Script", category: "dev", level: 90 },
+  { name: "Make.com", category: "automation", level: 88 },
+  { name: "Zapier", category: "automation", level: 85 },
+  { name: "n8n", category: "automation", level: 80 },
+  { name: "REST APIs", category: "dev", level: 82 },
+  { name: "Google Workspace", category: "platform", level: 92 },
+  { name: "SQL", category: "data", level: 78 },
+  { name: "Data Studio", category: "data", level: 85 },
+];
+
+export const processSteps = [
+  {
+    step: "01",
+    title: "Discover",
+    description: "Deep dive into your workflows, pain points, and goals. Map the full process before touching a single tool.",
+    icon: "🔍",
+  },
+  {
+    step: "02",
+    title: "Design",
+    description: "Architect the system logic, data model, and user flows. Present wireframes before a single line is built.",
+    icon: "🎨",
+  },
+  {
+    step: "03",
+    title: "Build",
+    description: "Rapid iterative development with weekly check-ins. You see working software at every milestone.",
+    icon: "⚙️",
+  },
+  {
+    step: "04",
+    title: "Deploy",
+    description: "Phased rollout with user training, documentation, and 30-day post-launch support included.",
+    icon: "🚀",
+  },
+];
+
+export const valueProps = [
+  {
+    title: "Workflow Automation",
+    description: "Eliminate manual, repetitive tasks. Build systems that run themselves so your team can focus on high-value work.",
+    icon: "⚡",
+    color: "blue",
+  },
+  {
+    title: "AppSheet Development",
+    description: "Custom mobile and web apps without traditional dev costs. Full-featured, scalable, and deeply integrated.",
+    icon: "📱",
+    color: "emerald",
+  },
+  {
+    title: "Data Systems",
+    description: "Transform scattered spreadsheets into structured, queryable databases with real-time dashboards.",
+    icon: "🗄️",
+    color: "blue",
+  },
+  {
+    title: "Process Optimization",
+    description: "Audit, redesign, and digitize your core processes. From discovery to deployment in weeks, not months.",
+    icon: "🔧",
+    color: "emerald",
+  },
+];
